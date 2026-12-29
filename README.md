@@ -48,6 +48,6 @@ Out of the 69.73M outstanding, 49.22M (70.58%) sits in the low risk group, 16.98
 
 ## 📌 What I Would Do Next
 
-- Start collection follow-up with BR-5 and BR-9 customers who are already over 90 days late.
+- Start collection follow up with BR 5 and BR 9 customers who are already over 90 days late.
 - Watch the medium risk group every month, before those balances become high risk.
 - Compare branch targets with risk, not only with revenue, so growth does not hide late payments.
