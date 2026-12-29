@@ -1,6 +1,6 @@
 # 📊 Risk Data Analytics
 
-![Risk Data Analytics cover](cover.jpg)
+![Risk Data Analytics cover](images/cover.jpg)
 
 A Power BI dashboard for Veridian Analytics that looks at revenue and portfolio risk together. The main question behind the project was simple: the company is selling, but how much of that money is late, and which branches carry the most risk?
 
@@ -15,7 +15,7 @@ Revenue alone does not show the full picture. A branch can look strong in sales 
 
 ## 📈 Dashboard Preview
 
-![Risk and portfolio overview dashboard](dashboard.jpg)
+![Risk and portfolio overview dashboard](images/dashboard.jpg)
 
 The first page shows the headline numbers: total revenue of 249.95M, cash inflow of 110.48M, average order value of 49.99K and total outstanding of 69.73M. PAR over 30 days is 14.77% and PAR over 90 days is 5.08%.
 
@@ -23,7 +23,7 @@ The monthly charts show revenue staying close to 18M to 20M through most of 2024
 
 ## 🏦 Branch and Risk Analysis
 
-![Branch risk analysis dashboard](branches.jpg)
+![Branch risk analysis dashboard](images/branches.jpg)
 
 The second page compares the 10 branches. BR-1 has the largest outstanding balance at 7.7M, but it is not the riskiest branch. BR-5 has the highest PAR over 30 days at 18.73%, the highest PAR over 90 days at 6.97%, and the most default customers with 22.
 
